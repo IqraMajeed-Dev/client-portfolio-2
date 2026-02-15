@@ -1,0 +1,77 @@
+.skills-section {
+  padding: 60px 10%;
+  background-color: #0f172a;
+  color: #f1f5f9;
+  border-bottom: 1px solid #222;
+}
+
+.skills-heading {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 40px;
+  color: #fff;
+}
+
+/* Animated tech icons container */
+.tech-icons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.tech-icon {
+  background-color: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+  font-size: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.tech-icon:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(168, 85, 247, 0.3);
+}
+
+/* Static skills grid */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.skill-badge {
+  background-color: #1e293b;
+  padding: 8px 15px;
+  border-radius: 12px;
+  font-size: 14px;
+  color: #d8b4fe;
+  box-shadow: 0 2px 6px rgba(168, 85, 247, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.skill-badge:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(168, 85, 247, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tech-icons {
+    gap: 15px;
+  }
+
+  .tech-icon {
+    font-size: 2.5rem;
+    padding: 15px;
+  }
+}

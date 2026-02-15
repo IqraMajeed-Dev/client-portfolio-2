@@ -1,0 +1,67 @@
+.projects-section {
+  padding: 6rem 10%;
+  background-color: #0f172a; /* Same as Navbar / Skills / Hero */
+  color: #f1f5f9;
+}
+
+.projects-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 300;
+  margin-bottom: 3rem;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.project-card {
+  background-color: #1e293b; /* Dark card background */
+  padding: 1.8rem;
+  border-radius: 1rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.project-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+  color: #8b5cf6; /* Purple accent for titles */
+}
+
+.project-card p {
+  font-size: 0.95rem;
+  line-height: 1.5rem;
+  margin-bottom: 1rem;
+  color: #cbd5e1; /* Slightly lighter text */
+}
+
+/* Tools badges */
+.project-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tool-badge {
+  background-color: #334155; /* Slightly lighter dark badge */
+  color: #f1f5f9;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .projects-section {
+    padding: 4rem 5%;
+  }
+}
